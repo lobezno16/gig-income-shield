@@ -19,13 +19,15 @@ export function Button({
     <button
       {...rest}
       className={`touch-target ${rest.className ?? ""}`}
+      aria-disabled={rest.disabled}
       style={{
         ...styles[variant],
         borderRadius: 4,
         padding: "0 16px",
         fontFamily: "var(--font-display)",
         fontWeight: 700,
-        cursor: "pointer",
+        cursor: rest.disabled ? "not-allowed" : "pointer",
+        opacity: rest.disabled ? 0.6 : 1,
         ...style,
       }}
     >
