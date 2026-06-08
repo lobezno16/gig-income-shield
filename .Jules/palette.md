@@ -1,3 +1,3 @@
-## 2026-04-24 - Accessibility labels on admin dashboard selects
-**Learning:** Native `<select>` elements used within control panels often miss explicit labels to save space, breaking screen reader navigation.
-**Action:** Always add `aria-label` to standalone or inline `<select>` inputs used for filtering or controls when no explicit `<label>` element is present.
+## 2024-06-08 - Accessible State for Custom Selection Buttons
+**Learning:** Custom interactive elements (like buttons styled as cards or toggles in Registration.tsx) acting as single-choice selectors need explicit state communication for screen readers. While visual styling indicates selection, assistive technologies require `aria-pressed={selected}` or `aria-selected={selected}` (within appropriate roles) to understand their active state.
+**Action:** When creating custom toggle or selector buttons, always bind `aria-pressed` to the same boolean state used for visual highlighting.
