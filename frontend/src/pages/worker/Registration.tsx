@@ -319,7 +319,7 @@ export function RegistrationPage() {
     setError("");
     const validPhone = await phoneForm.trigger("phone");
     if (!validPhone) {
-      setError("Enter a valid phone number in +91XXXXXXXXXX format.");
+      setError("Enter a valid phone number in +919876543210 format.");
       return;
     }
 
@@ -647,6 +647,7 @@ export function RegistrationPage() {
                 <button
                   key={platform}
                   type="button"
+                  aria-pressed={selected}
                   className="touch-target"
                   onClick={() => patch({ platform })}
                   style={{
@@ -781,6 +782,7 @@ export function RegistrationPage() {
                 <button
                   key={plan}
                   type="button"
+                  aria-pressed={selected}
                   className="touch-target"
                   onClick={() => patch({ plan })}
                   style={{
