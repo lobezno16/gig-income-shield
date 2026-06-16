@@ -647,6 +647,7 @@ export function RegistrationPage() {
                 <button
                   key={platform}
                   type="button"
+                  aria-pressed={selected}
                   className="touch-target"
                   onClick={() => patch({ platform })}
                   style={{
@@ -781,6 +782,7 @@ export function RegistrationPage() {
                 <button
                   key={plan}
                   type="button"
+                  aria-pressed={selected}
                   className="touch-target"
                   onClick={() => patch({ plan })}
                   style={{
