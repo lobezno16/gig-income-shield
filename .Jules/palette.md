@@ -1,3 +1,3 @@
-## 2026-04-24 - Accessibility labels on admin dashboard selects
-**Learning:** Native `<select>` elements used within control panels often miss explicit labels to save space, breaking screen reader navigation.
-**Action:** Always add `aria-label` to standalone or inline `<select>` inputs used for filtering or controls when no explicit `<label>` element is present.
+## 2024-08-01 - Accessible Toggle Buttons
+**Learning:** Custom interactive elements acting as toggle or selection buttons (e.g., plan or platform selectors) must use the `aria-pressed={selected}` attribute to accurately convey their active state to assistive technologies, ensuring screen readers announce them properly as toggle buttons.
+**Action:** When creating or reviewing custom selection UI elements (like cards acting as radio buttons), ensure `aria-pressed` is dynamically bound to the selection state.
