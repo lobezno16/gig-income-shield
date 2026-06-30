@@ -180,6 +180,7 @@ export function ClaimsQueuePage() {
               key={tab.key}
               type="button"
               className={`admin-filter-tab ${activeTab === tab.key ? "is-active" : ""}`}
+              aria-pressed={activeTab === tab.key}
               onClick={() => setActiveTab(tab.key)}
             >
               <span>{tab.label}</span>
