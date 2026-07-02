@@ -649,6 +649,7 @@ export function RegistrationPage() {
                   type="button"
                   className="touch-target"
                   onClick={() => patch({ platform })}
+                  aria-pressed={selected}
                   style={{
                     borderRadius: 8,
                     border: `1px solid ${selected ? style.border : "var(--bg-border)"}`,
@@ -783,6 +784,7 @@ export function RegistrationPage() {
                   type="button"
                   className="touch-target"
                   onClick={() => patch({ plan })}
+                  aria-pressed={selected}
                   style={{
                     borderRadius: 8,
                     border: `1px solid ${selected ? "var(--accent)" : "var(--bg-border)"}`,

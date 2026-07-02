@@ -181,6 +181,7 @@ export function ClaimsQueuePage() {
               type="button"
               className={`admin-filter-tab ${activeTab === tab.key ? "is-active" : ""}`}
               onClick={() => setActiveTab(tab.key)}
+              aria-pressed={activeTab === tab.key}
             >
               <span>{tab.label}</span>
               <Badge tone={activeTab === tab.key ? "accent" : "muted"}>{counts[tab.key] ?? 0}</Badge>
